@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@theme {
+  --color-plum: #2f2024; --color-berry: #a84f68; --color-berry-dark: #8c3d54; --color-violet: #75515e;
+  --color-lilac: #fbf6f2; --color-blush: #f6e7e4; --color-line: #e4d2cb; --color-muted: #8a797c;
+  --color-sage: #5f8f78; --color-amber: #c9892b;
+  --font-sans: Nunito, system-ui, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+}
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--color-lilac); color: var(--color-plum); font-family: var(--font-sans); }
+h1, h2, h3 { font-family: 'Playfair Display', serif; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; background: var(--color-berry); color: #fff; border-radius: .75rem; padding: .6rem 1.3rem; font-weight: 800; cursor: pointer; border: 1px solid var(--color-berry-dark); }
+.btn:hover { background: var(--color-berry-dark); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn-ghost { background: #fff; color: var(--color-plum); border: 1px solid var(--color-line); }
+.btn-ghost:hover { background: var(--color-blush); border-color: var(--color-berry); }
+.btn-dark { background: var(--color-plum); border-color: var(--color-plum); }
+.btn-dark:hover { background: #1a1114; }
+.btn-sm { padding: .35rem .85rem; font-size: .85rem; }
+.inp { width: 100%; border: 1px solid var(--color-line); border-radius: .75rem; padding: .65rem .9rem; background: #fff; }
+.inp:focus { outline: 2px solid var(--color-berry); outline-offset: 0; border-color: transparent; }
+.card { background: #fffdfb; border: 1.5px solid var(--color-line); border-radius: 1rem; box-shadow: 0 2px 10px rgba(74, 43, 49, .04); }
+.chip { border: 1.5px solid var(--color-line); background: #fff; border-radius: .75rem; padding: .4rem 1rem; font-weight: 700; font-size: .88rem; cursor: pointer; white-space: nowrap; }
+.chip:hover { background: var(--color-blush); border-color: var(--color-berry); }
+.chip-on { background: var(--color-berry); color: #fff; border-color: var(--color-berry); }
+.chip-on:hover { background: var(--color-berry-dark); }
+.badge { display: inline-block; border-radius: .5rem; padding: .2rem .65rem; font-size: .75rem; font-weight: 800; }
+.scroll-x { overflow-x: auto; scrollbar-width: none; }
+.scroll-x::-webkit-scrollbar { display: none; }
+:focus-visible { outline: 3px solid var(--color-violet); outline-offset: 2px; }
